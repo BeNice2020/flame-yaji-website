@@ -1,12 +1,8 @@
 
-/* =========================================
-   FLAME & YAJI - SHARED JAVASCRIPT
-========================================= */
+/*  FLAME & YAJI - SHARED JAVASCRIPT */
 
 
-/* =========================================
-   1. MOBILE NAVIGATION MENU
-========================================= */
+/* 1. MOBILE NAVIGATION MENU */
 
 // Select the mobile menu button and navigation menu.
 const menuToggle = document.getElementById("menu-toggle");
@@ -57,9 +53,7 @@ if (menuToggle && mobileMenu) {
 }
 
 
-/* =========================================
-   2. MENU CATEGORY FILTER
-========================================= */
+/* 2. MENU CATEGORY FILTER */
 
 // Select all category buttons and food cards.
 const filterButtons = document.querySelectorAll(".filter-btn");
@@ -113,9 +107,7 @@ if (filterButtons.length > 0 && menuCards.length > 0) {
 }
 
 
-/* =========================================
-   3. ORDER FORM VALIDATION
-========================================= */
+/*  3. ORDER FORM VALIDATION */
 
 // Select the order form and confirmation message.
 const orderForm = document.getElementById("order-form");
@@ -192,9 +184,7 @@ if (orderForm && formMessage) {
 }
 
 
-/* =========================================
-   4. SCROLL TO TOP BUTTON
-========================================= */
+/* 4. SCROLL TO TOP BUTTON */
 
 // Select the scroll-to-top button.
 const scrollTopButton = document.getElementById("scroll-top");
@@ -230,9 +220,7 @@ if (scrollTopButton) {
 }
 
 
-/* =========================================
-   5. SCROLLREVEAL ANIMATIONS
-========================================= */
+/* 5. SCROLLREVEAL ANIMATIONS */
 
 // Check that the ScrollReveal library has loaded.
 if (typeof ScrollReveal !== "undefined") {
