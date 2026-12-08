@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flame & Yaji | Authentic Nigerian Suya</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+     <!-- Custom Tailwind Colors -->
+    <script src="tailwind-custom.js"></script>
+
+    <link rel="stylesheet" href="fonts.css">
+
+
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- ScrollReveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+    
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navigation Bar -->
+    <nav class="bg-gray-950 text-white sticky top-0 z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <a href="index.html" class="text-2xl font-bold text-orange-500 fon-heading">
+                Flame <span class="text-amber-400">& Yaji</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" aria-current="page" class="text-orange-500 font-semibold">Home</a>
+                <a href="menu.html" class="hover:text-orange-500 transition">Menu</a>
+                <a href="gallery.html" class="hover:text-orange-500 transition">Gallery</a>
+                <a href="about.html" class="hover:text-orange-500 transition">About</a>
+                <a href="contact.html" class="bg-orange-600 hover:bg-orange-700 px-5 py-2 rounded-lg transition">Contact Us</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-toggle" class="md:hidden text-2xl" aria-label="Open navigation menu" aria-expanded="false">
+                <i class="ri-menu-line"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-5 space-y-4">
+            <a href="index.html" class="block text-orange-500">Home</a>
+            <a href="menu.html" class="block hover:text-orange-500">Menu</a>
+            <a href="gallery.html" class="block hover:text-orange-500">Gallery</a>
+            <a href="about.html" class="block hover:text-orange-500">About</a>
+            <a href="contact.html" class="block hover:text-orange-500">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gray-950 text-white">
+        <div class="max-w-7xl mx-auto px-6 py-20 md:py-28 grid md:grid-cols-2 gap-12 items-center">
+
+            <div class="reveal">
+                <span class="text-orange-400 uppercase tracking-widest font-semibold text-sm">
+                    Authentic Nigerian Grill Experience
+                </span>
+
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mt-5 mb-6">
+                    Taste the Fire.
+                    <span class="text-orange-500">Feel the Yaji.</span>
+                </h1>
+
+                <p class="text-gray-300 text-lg leading-relaxed mb-8 descrip">
+                    Welcome to Flame & Yaji Suya Spot, where fresh meats,
+                    authentic Nigerian spices and traditional charcoal grilling
+                    come together to create unforgettable flavours.
+                </p>
+
+                <div class="flex flex-wrap gap-4">
+                    <a href="menu.html"
+                       class="bg-orange-600 hover:bg-orange-700 px-7 py-3 rounded-lg font-semibold transition">
+                        Explore Menu
+                    </a>
+
+                    <a href="contact.html"
+                       class="border border-amber-400 text-amber-400 hover:bg-amber-400 hover:text-gray-950 px-7 py-3 rounded-lg font-semibold transition">
+                        Make an Enquiry
+                    </a>
+                </div>
+            </div>
+
+            <div class="reveal">
+                <img
+                    src="https://images.unsplash.com/photo-1544025162-d76694265947?w=900"
+                    alt="Freshly grilled barbecue meat"
+                    class="w-full h-80 md:h-[480px] object-cover rounded-2xl shadow-2xl  [mask-image:linear-gradient(to_right,transparent,black_60%)]">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-14 reveal">
+                <span class="text-orange-600 font-semibold uppercase tracking-widest text-sm">
+                    Why Choose Us
+                </span>
+
+                <h2 class="text-3xl md:text-4xl font-bold mt-3">
+                    Quality You Can Taste
+                </h2>
+
+                <p class="text-gray-500 mt-4 max-w-2xl mx-auto">
+                    Every meal is prepared with care, passion and ingredients
+                    selected to give you the best grilling experience.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Feature One -->
+                <div class="reveal bg-white p-8 rounded-xl shadow-md text-center hover:-translate-y-2 transition">
+                    <i class="ri-fire-line text-5xl text-orange-600"></i>
+                    <h3 class="text-xl font-bold mt-5 mb-3">Fresh Charcoal Grill</h3>
+                    <p class="text-gray-500">
+                        Our meats are freshly grilled over charcoal for
+                        that delicious smoky flavour.
+                    </p>
+                </div>
+
+                <!-- Feature Two -->
+                <div class="reveal bg-white p-8 rounded-xl shadow-md text-center hover:-translate-y-2 transition">
+                    <i class="ri-restaurant-2-line text-5xl text-orange-600"></i>
+                    <h3 class="text-xl font-bold mt-5 mb-3">Authentic Yaji Spice</h3>
+                    <p class="text-gray-500">
+                        Enjoy the rich taste of traditional Nigerian
+                        spices in every bite.
+                    </p>
+                </div>
+
+                <!-- Feature Three -->
+                <div class="reveal bg-white p-8 rounded-xl shadow-md text-center hover:-translate-y-2 transition">
+                    <i class="ri-truck-line text-5xl text-orange-600"></i>
+                    <h3 class="text-xl font-bold mt-5 mb-3">Fast Pickup & Delivery</h3>
+                    <p class="text-gray-500">
+                        Get your favourite meals through convenient
+                        pickup and delivery enquiries.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Meals Section -->
+    <section class="bg-gray-100 py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-14 reveal">
+                <span class="text-orange-600 font-semibold uppercase tracking-widest text-sm">
+                    Our Specialties
+                </span>
+
+                <h2 class="text-3xl md:text-4xl font-bold mt-3">
+                    Customer Favourite Meals
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!-- Meal One -->
+                <div class="reveal bg-white rounded-xl overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600"
+                         alt="Grilled beef suya"
+                         class="w-full h-60 object-cover">
+
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold">Classic Beef Suya</h3>
+                        <p class="text-gray-500 mt-2">
+                            Tender beef coated with our signature Yaji spice.
+                        </p>
+
+                        <div class="flex justify-between items-center mt-5">
+                            <span class="text-orange-600 font-bold text-xl">₦5,000</span>
+                            <a href="contact.html" class="text-orange-600 font-semibold hover:underline">
+                                Order Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Meal Two -->
+                <div class="reveal bg-white rounded-xl overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=600"
+                         alt="Fresh shawarma wrap"
+                         class="w-full h-60 object-cover">
+
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold">Chicken Shawarma</h3>
+                        <p class="text-gray-500 mt-2">
+                            Juicy chicken, fresh vegetables and creamy sauce.
+                        </p>
+
+                        <div class="flex justify-between items-center mt-5">
+                            <span class="text-orange-600 font-bold text-xl">₦4,500</span>
+                            <a href="contact.html" class="text-orange-600 font-semibold hover:underline">
+                                Order Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Meal Three -->
+                <div class="reveal bg-white rounded-xl overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=600"
+                         alt="Grilled chicken meal"
+                         class="w-full h-60 object-cover">
+
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold">Grilled Chicken</h3>
+                        <p class="text-gray-500 mt-2">
+                            Perfectly seasoned chicken grilled to perfection.
+                        </p>
+
+                        <div class="flex justify-between items-center mt-5">
+                            <span class="text-orange-600 font-bold text-xl">₦7,000</span>
+                            <a href="contact.html" class="text-orange-600 font-semibold hover:underline">
+                                Order Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="menu.html"
+                   class="inline-block bg-gray-950 text-white px-8 py-3 rounded-lg hover:bg-orange-600 transition">
+                    View Full Menu
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="bg-orange-600 text-white py-16 px-6 text-center reveal">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">
+            Ready for Something Delicious?
+        </h2>
+
+        <p class="mb-7 text-orange-100">
+            Explore our menu and send us your order enquiry today.
+        </p>
+
+        <a href="contact.html"
+           class="bg-gray-950 px-8 py-3 rounded-lg hover:bg-gray-800 transition inline-block">
+            Place an Enquiry
+        </a>
+    </section>
+
+    <!-- Shared Footer -->
+    <footer class="bg-gray-950 text-gray-300 py-12 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-10">
+
+            <div>
+                <h3 class="text-2xl font-bold text-orange-500 mb-4">
+                    Flame & Yaji
+                </h3>
+                <p class="text-gray-400 leading-relaxed">
+                    Bringing authentic Nigerian charcoal-grilled flavours
+                    and delicious meals closer to you.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-white font-bold text-lg mb-4">Quick Links</h3>
+                <div class="space-y-3">
+                    <a href="index.html" class="block hover:text-orange-500">Home</a>
+                    <a href="menu.html" class="block hover:text-orange-500">Menu</a>
+                    <a href="gallery.html" class="block hover:text-orange-500">Gallery</a>
+                    <a href="about.html" class="block hover:text-orange-500">About Us</a>
+                    <a href="contact.html" class="block hover:text-orange-500">Contact</a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-white font-bold text-lg mb-4">Contact Us</h3>
+                <p class="mb-3"><i class="ri-map-pin-line text-orange-500 mr-2"></i>Lagos, Nigeria</p>
+                <p class="mb-3"><i class="ri-phone-line text-orange-500 mr-2"></i>Contact number available on enquiry</p>
+                <p><i class="ri-time-line text-orange-500 mr-2"></i>Daily: 10 AM - 10 PM</p>
+            </div>
+
+        </div>
+
+        <div class="border-t border-gray-800 mt-10 pt-6 text-center text-sm text-gray-500">
+            &copy; 2026 Flame & Yaji Suya Spot. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <button id="scroll-top"
+        class="hidden fixed bottom-6 right-6 bg-orange-600 text-white w-12 h-12 rounded-full shadow-lg hover:bg-orange-700 z-50"
+        aria-label="Scroll to top">
+        <i class="ri-arrow-up-line text-2xl"></i>
+    </button>
+
+    <!-- Shared JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
