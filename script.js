@@ -179,7 +179,7 @@ if (orderForm && formMessage) {
             "Thank you, " + customerName +
             "! Your " + mealCategory +
             " enquiry for " + orderMethod.toLowerCase() +
-            " has been recorded in this demo.";
+            " has been submitted.";
 
         formMessage.className =
             "mt-6 p-4 rounded-lg text-center font-semibold bg-green-100 text-green-700";
