@@ -66,116 +66,112 @@
     </section>
 
     <!-- Contact Information and Form -->
-    <section class=max-w-lg mx-auto px-6 py-20">
+<section class="w-full max-w-xl mx-auto px-6 my-16 py-8">
 
-            <!-- Order Enquiry Form -->
-            <div class="lg:col-span-2 bg-white rounded-2xl shadow-lg p-7 md:p-10 reveal">
+    <!-- Order Enquiry Form -->
+    <div class="bg-white rounded-2xl shadow-lg p-7 md:p-10 reveal">
 
-                <h2 class="text-2xl font-bold mb-2">Send an Order Enquiry</h2>
+        <h2 class="text-2xl font-bold mb-2">Send an Order Enquiry</h2>
 
-                <p class="text-gray-500 mb-8">
-                    Fill in the information below and we will receive your enquiry.
-                </p>
+        <p class="text-gray-500 mb-8">
+            Fill in the information below and we will receive your enquiry.
+        </p>
 
-                <form id="order-form" novalidate>
+        <form id="order-form" novalidate>
 
-                    <!-- Customer Name -->
-                    <div class="mb-5">
-                        <label for="customer-name" class="block font-semibold mb-2">
-                            Full Name
-                        </label>
+            <!-- Customer Name -->
+            <div class="mb-5">
+                <label for="customer-name" class="block font-semibold mb-2">
+                    Full Name
+                </label>
 
-                        <input
-                            type="text"
-                            id="customer-name"
-                            placeholder="Enter your full name"
-                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500">
-                    </div>
-
-                    <!-- Phone Number -->
-                    <div class="mb-5">
-                        <label for="customer-phone" class="block font-semibold mb-2">
-                            Phone Number / WhatsApp
-                        </label>
-
-                        <input
-                            type="tel"
-                            id="customer-phone"
-                            placeholder="Enter your phone number"
-                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500">
-                    </div>
-
-                    <!-- Food Category -->
-                    <div class="mb-5">
-                        <label for="meal-category" class="block font-semibold mb-2">
-                            Select Category
-                        </label>
-
-                        <select
-                            id="meal-category"
-                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500">
-
-                            <option value="">Choose a category</option>
-                            <option value="Suya">Suya</option>
-                            <option value="Shawarma">Shawarma</option>
-                            <option value="Grills">Grills</option>
-                            <option value="Drinks">Drinks</option>
-                        </select>
-                    </div>
-
-                    <!-- Meal Details -->
-                    <div class="mb-5">
-                        <label for="order-details" class="block font-semibold mb-2">
-                            Quantity or Order Details
-                        </label>
-
-                        <textarea
-                            id="order-details"
-                            rows="4"
-                            placeholder="Describe the meal you want and the quantity..."
-                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500"></textarea>
-                    </div>
-
-                    <!-- Pickup or Delivery -->
-                    <div class="mb-7">
-                        <label for="order-method" class="block font-semibold mb-2">
-                            Pickup or Delivery
-                        </label>
-
-                        <select
-                            id="order-method"
-                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500">
-
-                            <option value="">Choose an option</option>
-                            <option value="Pickup">Pickup</option>
-                            <option value="Delivery">Delivery</option>
-                        </select>
-                    </div>
-
-                    <!-- Submit Button -->
-                    <button
-                        type="submit"
-                        class="w-full bg-orange-600 text-white py-4 rounded-lg font-bold hover:bg-orange-700 transition">
-
-                        Submit
-
-                    </button>
-
-                    <!-- Confirmation Message -->
-                    <div id="form-message"
-                         class="hidden mt-6 p-4 rounded-lg text-center font-semibold"
-                         role="status"
-                         aria-live="polite">
-                    </div>
-
-                </form>
-
+                <input
+                    type="text"
+                    id="customer-name"
+                    placeholder="Enter your full name"
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500">
             </div>
 
-      
+            <!-- Phone Number -->
+            <div class="mb-5">
+                <label for="customer-phone" class="block font-semibold mb-2">
+                    Phone Number / WhatsApp
+                </label>
 
-    </section>
+                <input
+                    type="tel"
+                    id="customer-phone"
+                    placeholder="Enter your phone number"
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500">
+            </div>
 
+            <!-- Food Category -->
+            <div class="mb-5">
+                <label for="meal-category" class="block font-semibold mb-2">
+                    Select Category
+                </label>
+
+                <select
+                    id="meal-category"
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500">
+
+                    <option value="">Choose a category</option>
+                    <option value="Suya">Suya</option>
+                    <option value="Shawarma">Shawarma</option>
+                    <option value="Grills">Grills</option>
+                    <option value="Drinks">Drinks</option>
+                </select>
+            </div>
+
+            <!-- Meal Details -->
+            <div class="mb-5">
+                <label for="order-details" class="block font-semibold mb-2">
+                    Quantity or Order Details
+                </label>
+
+                <textarea
+                    id="order-details"
+                    rows="4"
+                    placeholder="Describe the meal you want and the quantity..."
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500"></textarea>
+            </div>
+
+            <!-- Pickup or Delivery -->
+            <div class="mb-7">
+                <label for="order-method" class="block font-semibold mb-2">
+                    Pickup or Delivery
+                </label>
+
+                <select
+                    id="order-method"
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500">
+
+                    <option value="">Choose an option</option>
+                    <option value="Pickup">Pickup</option>
+                    <option value="Delivery">Delivery</option>
+                </select>
+            </div>
+
+            <!-- Submit Button -->
+            <button
+                type="submit"
+                class="w-full bg-orange-600 text-white py-4 rounded-lg font-bold hover:bg-orange-700 transition">
+                Submit
+            </button>
+
+            <!-- Confirmation Message -->
+            <div id="form-message"
+                 class="hidden mt-6 p-4 rounded-lg text-center font-semibold"
+                 role="status"
+                 aria-live="polite">
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+    
     <!-- Footer -->
     <footer class="bg-gray-950 text-gray-300 py-12 px-6">
         <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-10">
